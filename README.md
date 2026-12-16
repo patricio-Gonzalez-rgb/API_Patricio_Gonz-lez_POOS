@@ -11,6 +11,8 @@ La primera vez pide crear un usuario. La clave se guarda como hash bcrypt en
 usuarios.json.
 POST, PUT y DELETE son simulados: la API no guarda los cambios.
 
+En caso de no recordar su contraseña o usuario borre el archivo usuarios.json y cree otro usuario
+
 ## Indicadores
 
 Indicador y Dónde se cumple
