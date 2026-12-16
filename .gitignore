@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+# Nunca subir credenciales al repositorio
+usuarios.json
